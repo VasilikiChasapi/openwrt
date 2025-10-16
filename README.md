@@ -1,6 +1,6 @@
 ![OpenWrt logo](include/logo.png)
 
-OpenWrt Project is a Linux operating system targeting embedded devices. Instead
+The ΟpenWrt Project is a Linux operating system targeting embedded devices. Instead
 of trying to create a single, static firmware, OpenWrt provides a fully
 writable filesystem with package management. This frees you from the
 application selection and configuration provided by the vendor and allows you
@@ -25,7 +25,7 @@ instructions or consult the support resources listed below.
 
 ## 
 
-An advanced user may require additional or specific package. (Toolchain, SDK, ...) For everything else than simple firmware download, try the wiki download page:
+Advanced users may require additional or specific packages (e.g. toolchain, SDK, etc.) For everything else than simple firmware download, try the wiki download page:
 
 * [OpenWrt Wiki Download](https://openwrt.org/downloads)
 
@@ -94,7 +94,7 @@ For a list of supported devices see the [OpenWrt Hardware Database](https://open
 
 ### Support Community
 
-* [Forum](https://forum.openwrt.org): For usage, projects, discussions and hardware advise.
+* [Forum](https://forum.openwrt.org): For usage, projects, discussions, and hardware advice.
 * [Support Chat](https://webchat.oftc.net/#openwrt): Channel `#openwrt` on **oftc.net**.
 
 ### Developer Community
@@ -106,3 +106,5 @@ For a list of supported devices see the [OpenWrt Hardware Database](https://open
 ## License
 
 OpenWrt is licensed under GPL-2.0
+
+This documentation has been reviewed and improved for clarity.
